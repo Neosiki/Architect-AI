@@ -1,0 +1,5 @@
+{
+  "name": "Landmark Blueprint Generator",
+  "description": "Transform landmark photos into detailed technical infographics with blueprint annotations using Gemini.",
+  "requestFramePermissions": []
+}
